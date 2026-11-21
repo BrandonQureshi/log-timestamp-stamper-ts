@@ -1,0 +1,17 @@
+{
+  "name": "log-timestamp-stamper-ts",
+  "version": "0.1.0",
+  "description": "Generates increasing unique timestamps for logs from concurrent async tasks.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
