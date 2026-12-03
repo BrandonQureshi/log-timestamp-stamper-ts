@@ -47,3 +47,10 @@ issued, the stamper will keep returning values one greater than the last,
 not values that follow the new clock. That is deliberate: the guarantee is
 monotonic ordering, not wall-clock fidelity. If you need both, record the
 raw clock alongside the stamp.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
